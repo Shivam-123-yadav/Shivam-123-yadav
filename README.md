@@ -85,7 +85,7 @@ Full stack job portal with:
 
 ## 📊 GitHub Stats
 
-![Shivam's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shivam-123-yadav&show_icons=true)
+![Shivam's GitHub stats] https://github-readme-stats.vercel.app/api?username=Shivam-123-yadav&show_icons=true
 
 ---
 
