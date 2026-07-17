@@ -1,101 +1,156 @@
 # Hi 👋 I'm Shivam Yadav
 
-🚀 Full Stack Developer | Python • Django • React  
-⚡ Backend Specialist | REST APIs | Linux Deployment  
+## Python Full Stack Developer | Django | Django REST Framework | PostgreSQL | Docker | Redis | Celery | React
 
-📍 Mumbai, India  
+📍 Mumbai, India
 
 ---
 
 ## 👨‍💻 About Me
 
-Backend-focused Full Stack Developer with experience building scalable web applications using Django and React.
+Backend-focused Python Full Stack Developer with hands-on industry experience building production-ready web applications using Python, Django, Django REST Framework, React, and PostgreSQL.
 
-✔ Build production-ready REST APIs  
-✔ Deploy applications on Linux VPS using Nginx & Gunicorn  
-✔ Integrate secure payment gateways (Razorpay, Cashfree)  
-✔ Optimize database queries & backend performance  
+I have worked on multiple live projects involving secure payment integrations, REST APIs, role-based access control, database optimization, and Linux-based deployments.
 
-I enjoy building real-world platforms that serve real users.
+### What I Do
 
----
-
-## 🛠 Tech Stack
-
-**Backend**
-
-Python | Django | Django REST Framework | FastAPI  
-
-**Frontend**
-
-React | JavaScript | HTML | CSS | Bootstrap  
-
-**Database**
-
-PostgreSQL | SQLite  
-
-**DevOps**
-
-Linux | Nginx | Gunicorn | Docker | CI/CD  
-
-**Tools**
-
-Git | GitHub | Postman | VS Code | PyCharm  
+- Build scalable REST APIs using Django & Django REST Framework
+- Design secure authentication systems using JWT & RBAC
+- Optimize PostgreSQL databases using Indexing, `select_related()`, and `prefetch_related()`
+- Develop responsive frontend interfaces using React, HTML, CSS & JavaScript
+- Deploy production applications using Docker, Linux, Nginx & Gunicorn
+- Implement asynchronous background jobs using Celery & Redis
+- Integrate secure payment gateways (Razorpay & Cashfree)
 
 ---
 
-## 🚀 Projects
+# 🛠 Tech Stack
 
-### 🔹 Service Booking Platform
-Django based service booking system with payment integration.
+### Backend
 
-Features
-- Razorpay Payment Integration
+- Python
+- Django
+- Django REST Framework
+- REST APIs
+- JWT Authentication
+
+### Frontend
+
+- React
+- JavaScript
+- HTML
+- CSS
+- Bootstrap
+
+### Database
+
+- PostgreSQL
+- SQLite
+
+### DevOps
+
+- Docker
+- Linux
+- Ubuntu
+- Nginx
+- Gunicorn
+- Redis
+- Celery
+- GitHub Actions (CI/CD)
+
+### Tools
+
+- Git
+- GitHub
+- Postman
+- VS Code
+- PyCharm
+
+---
+
+# 🚀 Featured Projects
+
+## 🔹 KlickIT CRM – Enterprise CRM
+
+**Tech Stack**
+
+Python • Django • DRF • PostgreSQL • Redis • Celery • Docker Compose
+
+### Highlights
+
+- Multi-branch Enterprise CRM
+- JWT Authentication & RBAC
+- Sales, Billing & Inventory Management
+- PostgreSQL Query Optimization
+- Celery + Redis Background Tasks
+- Dockerized Production Deployment
+
+---
+
+## 🔹 Bose Service Center
+
+**Tech Stack**
+
+Python • Django • MySQL • Cashfree • Gunicorn • Nginx
+
+### Highlights
+
+- Service Booking Platform
+- Secure Cashfree Payment Integration
 - Order Management System
 - Admin Dashboard
-- REST APIs
+- Email Notifications
+- Linux Production Deployment
 
-🔗 Live  
+🔗 Live Demo
+
 https://www.boseservicecenter.co.in/
 
 ---
 
-### 🔹 TaskMaster (Project Management System)
+## 🔹 KlickIT Corporate Website
 
-Tech Stack: Django + React + PostgreSQL
+**Tech Stack**
 
-Features
-- Role Based Access Control
-- Project & Task Management
-- Team Collaboration
-- Real-time dashboard
+Django • PostgreSQL • Bootstrap
 
----
+### Highlights
 
-### 🔹 Job Portal
-
-Full stack job portal with:
-
-- User authentication
-- File uploads
-- Job filtering
+- Corporate Website
+- Service Booking Platform
+- Lead Management
 - REST APIs
+- Technical SEO
+- Google Analytics
+
+🔗 Live Demo
+
+https://klickit.co.in/
 
 ---
 
-## 📊 GitHub Stats
+# 📈 Currently Learning
 
-![Shivam's GitHub stats] https://github-readme-stats.vercel.app/api?username=Shivam-123-yadav&show_icons=true
+- AWS (EC2, S3)
+- System Design
+- Scalable Backend Architecture
 
 ---
 
-## 🌐 Connect With Me
+# 📫 Connect With Me
 
-LinkedIn  
+**LinkedIn**
+
 https://www.linkedin.com/in/shivam-yadav-23b4a1317/
 
-Portfolio  
+**Portfolio**
+
 https://my-portfolio-eta-eight-21.vercel.app/
 
-Email  
+**GitHub**
+
+https://github.com/Shivam-123-yadav
+
+**Email**
+
 sshivamyadav272@gmail.com
