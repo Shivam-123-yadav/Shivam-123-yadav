@@ -1,6 +1,6 @@
 # Hi 👋 I'm Shivam Yadav
 
-## Python Full Stack Developer | Django | Django REST Framework | PostgreSQL | Docker | Redis | Celery | React
+## Python Full Stack Developer | Django | DRF | FastAPI | React
 
 📍 Mumbai, India
 
@@ -8,19 +8,23 @@
 
 ## 👨‍💻 About Me
 
-Backend-focused Python Full Stack Developer with hands-on industry experience building production-ready web applications using Python, Django, Django REST Framework, React, and PostgreSQL.
+Python Full Stack Developer with hands-on industry experience building and deploying production-ready web applications, business platforms, and REST APIs using Python, Django, Django REST Framework, FastAPI, React, and PostgreSQL.
 
-I have worked on multiple live projects involving secure payment integrations, REST APIs, role-based access control, database optimization, and Linux-based deployments.
+Experienced in backend development, API design, JWT authentication, role-based access control, database optimization, asynchronous processing, real-time communication, and Linux-based production deployments.
+
+I enjoy building reliable backend systems, solving real-world business problems, and taking applications from development to production.
 
 ### What I Do
 
-- Build scalable REST APIs using Django & Django REST Framework
-- Design secure authentication systems using JWT & RBAC
-- Optimize PostgreSQL databases using Indexing, `select_related()`, and `prefetch_related()`
-- Develop responsive frontend interfaces using React, HTML, CSS & JavaScript
-- Deploy production applications using Docker, Linux, Nginx & Gunicorn
-- Implement asynchronous background jobs using Celery & Redis
-- Integrate secure payment gateways (Razorpay & Cashfree)
+- Build scalable REST APIs using Django, DRF, and FastAPI
+- Design secure authentication using JWT and Role-Based Access Control (RBAC)
+- Build responsive web applications using React, JavaScript, HTML, CSS, and Bootstrap
+- Design and optimize PostgreSQL and MySQL databases
+- Implement database optimization using indexing, `select_related()`, and `prefetch_related()`
+- Build asynchronous background workflows using Celery and Redis
+- Implement real-time communication using WebSockets and Redis
+- Integrate payment gateways such as Razorpay and Cashfree
+- Deploy and maintain production applications using Linux, Nginx, Gunicorn, and Docker
 
 ---
 
@@ -31,8 +35,10 @@ I have worked on multiple live projects involving secure payment integrations, R
 - Python
 - Django
 - Django REST Framework
+- FastAPI
 - REST APIs
 - JWT Authentication
+- Role-Based Access Control (RBAC)
 
 ### Frontend
 
@@ -41,22 +47,34 @@ I have worked on multiple live projects involving secure payment integrations, R
 - HTML
 - CSS
 - Bootstrap
+- Vite
 
 ### Database
 
 - PostgreSQL
+- MySQL
 - SQLite
+- SQL
+- Django ORM
+- SQLAlchemy
+- Database Indexing
 
-### DevOps
+### Async & Real-Time
 
-- Docker
+- Celery
+- Redis
+- WebSockets
+- Django Channels
+
+### DevOps & Deployment
+
 - Linux
 - Ubuntu
 - Nginx
 - Gunicorn
-- Redis
-- Celery
-- GitHub Actions (CI/CD)
+- Docker
+- Docker Compose
+- SSL/TLS
 
 ### Tools
 
@@ -66,74 +84,105 @@ I have worked on multiple live projects involving secure payment integrations, R
 - VS Code
 - PyCharm
 
+### Payments & Integrations
+
+- Razorpay
+- Cashfree
+
 ---
 
 # 🚀 Featured Projects
 
-## 🔹 KlickIT CRM – Enterprise CRM
+## 🔹 KlickIT CRM — Enterprise Customer Relationship Management System
 
 **Tech Stack**
 
-Python • Django • DRF • PostgreSQL • Redis • Celery • Docker Compose
+Python • Django • Django REST Framework • PostgreSQL • Celery • Redis • Docker Compose
 
 ### Highlights
 
-- Multi-branch Enterprise CRM
-- JWT Authentication & RBAC
-- Sales, Billing & Inventory Management
-- PostgreSQL Query Optimization
-- Celery + Redis Background Tasks
-- Dockerized Production Deployment
+- Enterprise multi-branch CRM covering customer, sales, billing, inventory, and service operations
+- Built secure REST APIs with JWT authentication and branch-level RBAC
+- Implemented asynchronous workflows using Celery and Redis for notifications, PDF generation, and business processes
+- Optimized PostgreSQL queries using indexing, `select_related()`, and `prefetch_related()`
+- Containerized and deployed the application using Docker Compose
 
 ---
 
-## 🔹 Bose Service Center
+## 🔹 KlickIT Service Operations Management Platform
 
 **Tech Stack**
 
-Python • Django • MySQL • Cashfree • Gunicorn • Nginx
+Python • FastAPI • React • PostgreSQL • JWT • WebSockets • Redis • Nginx • Linux
 
 ### Highlights
 
-- Service Booking Platform
-- Secure Cashfree Payment Integration
-- Order Management System
-- Admin Dashboard
-- Email Notifications
-- Linux Production Deployment
+- Production-ready service operations platform for branch-wise job tracking and service workflow management
+- Implemented REST APIs with JWT authentication and role-based access control
+- Built job lifecycle management, repair tracking, part requests, advance payment tracking, ETA monitoring, and operational analytics
+- Implemented real-time job and status synchronization using WebSockets and Redis
+- Deployed the application on a Linux VPS using Nginx, Gunicorn, HTTPS/SSL, and domain-based routing
 
-🔗 Live Demo
-
-https://www.boseservicecenter.co.in/
+🔗 Live Demo: https://dashboard.klickitsolutions.in
 
 ---
 
-## 🔹 KlickIT Corporate Website
+## 🔹 KlickIT Solutions — Corporate Website & Service Booking Platform
 
 **Tech Stack**
 
-Django • PostgreSQL • Bootstrap
+Python • Django • Django REST Framework • PostgreSQL • Bootstrap
 
 ### Highlights
 
-- Corporate Website
-- Service Booking Platform
-- Lead Management
-- REST APIs
-- Technical SEO
-- Google Analytics
+- Developed a production service booking platform with multi-step booking workflows and lead management
+- Built REST APIs and database-driven booking workflows using Django and DRF
+- Implemented JWT authentication, email notifications, and backend business logic
+- Optimized frequently accessed database operations using Django ORM and indexing
+- Implemented technical SEO using metadata, sitemap, and structured data
+- Integrated Google Analytics and Google Search Console for website monitoring
 
-🔗 Live Demo
-
-https://klickit.co.in/
+🔗 Live Demo: https://klickit.co.in
 
 ---
 
-# 📈 Currently Learning
+# 💼 Professional Experience
+
+### Python Full Stack Developer — KlickIT Solutions & Services
+
+Working on production web applications involving:
+
+- Django, Django REST Framework, and FastAPI backend development
+- REST API development and JWT authentication
+- React-based dashboards and business applications
+- PostgreSQL and MySQL database management and optimization
+- Celery and Redis for asynchronous background processing
+- WebSockets for real-time application features
+- Linux-based production deployment using Nginx and Gunicorn
+- Docker and Docker Compose for application deployment
+
+---
+
+### Full Stack Developer Intern — Digital Blinc
+
+Worked on full-stack web application development involving:
+
+- React-based responsive interfaces
+- REST API integration
+- Database-driven application workflows
+- CRUD operations
+- Authentication workflows
+- Search and filtering functionality
+- Secure file upload and application workflows
+
+---
+
+# 📚 Currently Learning
 
 - AWS (EC2, S3)
 - System Design
 - Scalable Backend Architecture
+- Advanced Backend Development
 
 ---
 
