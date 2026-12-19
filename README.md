@@ -1,205 +1,81 @@
-# Hi 👋 I'm Shivam Yadav
+<h1 align="center">Shivam Yadav</h1>
 
-## Python Full Stack Developer | Django | DRF | FastAPI | React
+<p align="center">
+  <strong>Python Full Stack Developer</strong> &middot; Django &middot; DRF &middot; FastAPI &middot; React &middot; PostgreSQL &middot; Linux Deployment<br/>
+  Mumbai, India &middot; Currently at <a href="https://klickit.co.in">KlickIT Solutions &amp; Services</a>
+</p>
 
-📍 Mumbai, India
-
----
-
-## 👨‍💻 About Me
-
-Python Full Stack Developer with hands-on industry experience building and deploying production-ready web applications, business platforms, and REST APIs using Python, Django, Django REST Framework, FastAPI, React, and PostgreSQL.
-
-Experienced in backend development, API design, JWT authentication, role-based access control, database optimization, asynchronous processing, real-time communication, and Linux-based production deployments.
-
-I enjoy building reliable backend systems, solving real-world business problems, and taking applications from development to production.
-
-### What I Do
-
-- Build scalable REST APIs using Django, DRF, and FastAPI
-- Design secure authentication using JWT and Role-Based Access Control (RBAC)
-- Build responsive web applications using React, JavaScript, HTML, CSS, and Bootstrap
-- Design and optimize PostgreSQL and MySQL databases
-- Implement database optimization using indexing, `select_related()`, and `prefetch_related()`
-- Build asynchronous background workflows using Celery and Redis
-- Implement real-time communication using WebSockets and Redis
-- Integrate payment gateways such as Razorpay and Cashfree
-- Deploy and maintain production applications using Linux, Nginx, Gunicorn, and Docker
+<p align="center">
+  <a href="https://my-portfolio-eta-eight-21.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/shivam-yadav-23b4a1317/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sshivamyadav272@gmail.com"><img src="https://img.shields.io/badge/Email-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-# 🛠 Tech Stack
+## About
 
-### Backend
+I build and ship backend-heavy business applications: REST APIs, role-based dashboards, CRMs and booking platforms that real teams use every day. My work covers the whole lifecycle: modelling the data, designing the API, building the React UI and deploying it on a Linux server behind Nginx and Gunicorn.
 
-- Python
-- Django
-- Django REST Framework
-- FastAPI
-- REST APIs
-- JWT Authentication
-- Role-Based Access Control (RBAC)
+- Build REST APIs with **Django REST Framework** and **FastAPI**
+- Secure apps with **JWT authentication** and **role-based access control**
+- Model and tune **PostgreSQL / MySQL** (indexing, `select_related`, `prefetch_related`)
+- Run background work with **Celery + Redis**
+- Deploy on **Ubuntu VPS** with Nginx, Gunicorn, SSL and Docker Compose
 
-### Frontend
+## Tech Stack
 
-- React
-- JavaScript
-- HTML
-- CSS
-- Bootstrap
-- Vite
+**Backend**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
 
-### Database
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-- PostgreSQL
-- MySQL
-- SQLite
-- SQL
-- Django ORM
-- SQLAlchemy
-- Database Indexing
+**Data**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### Async & Real-Time
+**DevOps**
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-- Celery
-- Redis
-- WebSockets
-- Django Channels
+## Featured Projects
 
-### DevOps & Deployment
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **KlickIT Service Dashboard** | Branch-wise service job tracking with role-based access: job lifecycle, part requests, advance payments, ETA and analytics | Django, DRF, SimpleJWT, React, PostgreSQL, Nginx | [Code](https://github.com/Shivam-123-yadav/KLICKIT_Dashboard) &middot; [Live](https://dashboard.klickitsolutions.in) |
+| **KlickIT CRM** | Multi-branch CRM for customers, service requests, billing and follow-ups, with async notifications | Django, Celery, Redis, Channels, PostgreSQL, Docker Compose | [Code](https://github.com/Shivam-123-yadav/klickit-crm) &middot; [Live](https://crm.klickitsolutions.in) |
+| **KlickIT Corporate Platform** | Company website with onsite/offsite service booking, lead capture, online payments and technical SEO | Django, PostgreSQL, Cashfree, Bootstrap | [Code](https://github.com/Shivam-123-yadav/KlickIT-Solutions-Corporate-Platform) &middot; [Live](https://klickit.co.in) |
+| **KlickIT Bose Service Center** | Repair booking, job tracking and online payments for a service center | Django, HTML, Bootstrap | [Code](https://github.com/Shivam-123-yadav/KlickIT-Bose-Service-Center) |
+| **TrackAttend** | Attendance tracker with holiday management and Google Sheets sync | Python, Django, Google Sheets API | [Code](https://github.com/Shivam-123-yadav/TrackAttend-Smart-Attendance-Tracker) |
+| **TaskMaster** | Project and task management with user accounts and a REST API | Django REST Framework, JavaScript | [Code](https://github.com/Shivam-123-yadav/TaskMaster) |
 
-- Linux
-- Ubuntu
-- Nginx
-- Gunicorn
-- Docker
-- Docker Compose
-- SSL/TLS
+## Experience
 
-### Tools
+**Python Full Stack Developer, KlickIT Solutions & Services**
+Built and maintain the company's production apps (service dashboard, CRM, corporate booking site). I own API design, JWT/RBAC auth, PostgreSQL tuning, Celery background jobs and Linux deployments with Nginx and Gunicorn.
 
-- Git
-- GitHub
-- Postman
-- VS Code
-- PyCharm
+**Full Stack Developer Intern, Digital Blinc**
+Built React interfaces against REST APIs: CRUD workflows, authentication, search and filtering, and secure file uploads.
 
-### Payments & Integrations
+## Currently Learning
 
-- Razorpay
-- Cashfree
-
----
-
-# 🚀 Featured Projects
-
-## 🔹 KlickIT CRM — Enterprise Customer Relationship Management System
-
-**Tech Stack**
-
-Python • Django • Django REST Framework • PostgreSQL • Celery • Redis • Docker Compose
-
-### Highlights
-
-- Enterprise multi-branch CRM covering customer, sales, billing, inventory, and service operations
-- Built secure REST APIs with JWT authentication and branch-level RBAC
-- Implemented asynchronous workflows using Celery and Redis for notifications, PDF generation, and business processes
-- Optimized PostgreSQL queries using indexing, `select_related()`, and `prefetch_related()`
-- Containerized and deployed the application using Docker Compose
+AWS (EC2, S3) &middot; System Design &middot; Scalable backend architecture
 
 ---
 
-## 🔹 KlickIT Service Operations Management Platform
-
-**Tech Stack**
-
-Python • FastAPI • React • PostgreSQL • JWT • WebSockets • Redis • Nginx • Linux
-
-### Highlights
-
-- Production-ready service operations platform for branch-wise job tracking and service workflow management
-- Implemented REST APIs with JWT authentication and role-based access control
-- Built job lifecycle management, repair tracking, part requests, advance payment tracking, ETA monitoring, and operational analytics
-- Implemented real-time job and status synchronization using WebSockets and Redis
-- Deployed the application on a Linux VPS using Nginx, Gunicorn, HTTPS/SSL, and domain-based routing
-
-🔗 Live Demo: https://dashboard.klickitsolutions.in
-
----
-
-## 🔹 KlickIT Solutions — Corporate Website & Service Booking Platform
-
-**Tech Stack**
-
-Python • Django • Django REST Framework • PostgreSQL • Bootstrap
-
-### Highlights
-
-- Developed a production service booking platform with multi-step booking workflows and lead management
-- Built REST APIs and database-driven booking workflows using Django and DRF
-- Implemented JWT authentication, email notifications, and backend business logic
-- Optimized frequently accessed database operations using Django ORM and indexing
-- Implemented technical SEO using metadata, sitemap, and structured data
-- Integrated Google Analytics and Google Search Console for website monitoring
-
-🔗 Live Demo: https://klickit.co.in
-
----
-
-# 💼 Professional Experience
-
-### Python Full Stack Developer — KlickIT Solutions & Services
-
-Working on production web applications involving:
-
-- Django, Django REST Framework, and FastAPI backend development
-- REST API development and JWT authentication
-- React-based dashboards and business applications
-- PostgreSQL and MySQL database management and optimization
-- Celery and Redis for asynchronous background processing
-- WebSockets for real-time application features
-- Linux-based production deployment using Nginx and Gunicorn
-- Docker and Docker Compose for application deployment
-
----
-
-### Full Stack Developer Intern — Digital Blinc
-
-Worked on full-stack web application development involving:
-
-- React-based responsive interfaces
-- REST API integration
-- Database-driven application workflows
-- CRUD operations
-- Authentication workflows
-- Search and filtering functionality
-- Secure file upload and application workflows
-
----
-
-# 📚 Currently Learning
-
-- AWS (EC2, S3)
-- System Design
-- Scalable Backend Architecture
-- Advanced Backend Development
-
----
-
-# 📫 Connect With Me
-
-**LinkedIn**
-
-https://www.linkedin.com/in/shivam-yadav-23b4a1317/
-
-**Portfolio**
-
-https://my-portfolio-eta-eight-21.vercel.app/
-
-**GitHub**
-
-https://github.com/Shivam-123-yadav
-
-**Email**
-
-sshivamyadav272@gmail.com
+<p align="center">Open to Python / Full Stack Developer roles. The fastest way to reach me is <a href="mailto:sshivamyadav272@gmail.com">email</a>.</p>
