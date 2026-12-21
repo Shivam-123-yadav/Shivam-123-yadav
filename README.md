@@ -67,6 +67,16 @@ Build and maintain business applications for service operations, including a job
 **Full Stack Developer Intern, Digital Blinc**  
 Built React interfaces integrated with REST APIs, including CRUD workflows, authentication, search and filtering, and file uploads.
 
+## Achievements
+
+<p align="center">
+  <a href="https://github.com/Shivam-123-yadav?tab=achievements">
+    <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="120" alt="Pull Shark achievement"/>
+  </a>
+</p>
+
+<p align="center"><strong>Pull Shark</strong> &middot; Bronze &middot; x2</p>
+
 ## Currently Learning
 
 AWS (EC2, S3) &middot; System Design &middot; Scalable backend architecture
