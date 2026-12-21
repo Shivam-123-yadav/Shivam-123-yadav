@@ -52,7 +52,7 @@ I build practical full-stack applications and AI-powered systems, with a focus o
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **Nexora AI** | Multi-model AI orchestration platform foundation with specialist agents, task routing, provider fallback and workflows | React, Django, FastAPI, Python, TypeScript | [Code](https://github.com/Shivam-123-yadav/Nexora) |
+| **Nexora AI** | Multi-model AI orchestration platform foundation with specialist agents, task routing, provider fallback and workflows | React, Django, FastAPI, Python, TypeScript | [Code](https://github.com/Shivam-123-yadav/Nexora) &middot; [Live](https://nexora-mu-weld.vercel.app/) |
 | **KLICKIT Job Sheet Dashboard** | Branch-aware job tracking with role-based access, repair statuses, ETA management and analytics | Django, DRF, React, Vite, MySQL | [Code](https://github.com/Shivam-123-yadav/KLICKIT_Dashboard) |
 | **KlickIT CRM** | Multi-branch service workflow with job sheets, quotations, billing, audit history and notifications | Django, DRF, MySQL, Celery, Redis | [Code](https://github.com/Shivam-123-yadav/klickit-crm) |
 | **KlickIT Booking Platform** | Onsite and offsite service bookings, Cashfree payments, PDF confirmations and notifications | Django, MySQL, Cashfree, Twilio | [Code](https://github.com/Shivam-123-yadav/KlickIT-Solutions-Corporate-Platform) &middot; [Live](https://klickit.co.in) |
