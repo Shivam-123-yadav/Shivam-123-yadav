@@ -1,8 +1,8 @@
 <h1 align="center">Shivam Yadav</h1>
 
 <p align="center">
-  <strong>Python Full Stack Developer</strong> &middot; Django &middot; DRF &middot; FastAPI &middot; React &middot; PostgreSQL &middot; Linux Deployment<br/>
-  Mumbai, India &middot; Currently at <a href="https://klickit.co.in">KlickIT Solutions &amp; Services</a>
+  <strong>Python Full Stack Developer</strong> &middot; Django &middot; DRF &middot; React &middot; PostgreSQL &middot; MySQL &middot; Linux Deployment<br/>
+  Mumbai, India &middot; <a href="https://klickit.co.in">KlickIT Solutions &amp; Services</a>
 </p>
 
 <p align="center">
@@ -15,13 +15,13 @@
 
 ## About
 
-I build and ship backend-heavy business applications: REST APIs, role-based dashboards, CRMs and booking platforms that real teams use every day. My work covers the whole lifecycle: modelling the data, designing the API, building the React UI and deploying it on a Linux server behind Nginx and Gunicorn.
+I build practical full-stack applications and data workflows, with a focus on Django REST APIs, role-based access, React interfaces, integrations and deployment. My projects include business tools for service operations, booking and attendance, as well as independent web and data projects.
 
-- Build REST APIs with **Django REST Framework** and **FastAPI**
-- Secure apps with **JWT authentication** and **role-based access control**
-- Model and tune **PostgreSQL / MySQL** (indexing, `select_related`, `prefetch_related`)
-- Run background work with **Celery + Redis**
-- Deploy on **Ubuntu VPS** with Nginx, Gunicorn, SSL and Docker Compose
+- Design and build APIs with **Django REST Framework** and **FastAPI**
+- Implement **JWT authentication** and **role-based access control**
+- Work with **PostgreSQL** and **MySQL**, and use **Celery + Redis** for background jobs
+- Build responsive interfaces with **React**, JavaScript and modern CSS
+- Deploy and maintain applications on **Linux** with tools including Nginx, Gunicorn and Docker
 
 ## Tech Stack
 
@@ -45,7 +45,7 @@ I build and ship backend-heavy business applications: REST APIs, role-based dash
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**DevOps**
+**DevOps & Tools**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=flat-square&logo=gunicorn&logoColor=white)
@@ -57,20 +57,20 @@ I build and ship backend-heavy business applications: REST APIs, role-based dash
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **KlickIT Service Dashboard** | Branch-wise service job tracking with role-based access: job lifecycle, part requests, advance payments, ETA and analytics | Django, DRF, SimpleJWT, React, PostgreSQL, Nginx | [Code](https://github.com/Shivam-123-yadav/KLICKIT_Dashboard) &middot; [Live](https://dashboard.klickitsolutions.in) |
-| **KlickIT CRM** | Multi-branch CRM for customers, service requests, billing and follow-ups, with async notifications | Django, Celery, Redis, Channels, PostgreSQL, Docker Compose | [Code](https://github.com/Shivam-123-yadav/klickit-crm) &middot; [Live](https://crm.klickitsolutions.in) |
-| **KlickIT Corporate Platform** | Company website with onsite/offsite service booking, lead capture, online payments and technical SEO | Django, PostgreSQL, Cashfree, Bootstrap | [Code](https://github.com/Shivam-123-yadav/KlickIT-Solutions-Corporate-Platform) &middot; [Live](https://klickit.co.in) |
-| **KlickIT Bose Service Center** | Repair booking, job tracking and online payments for a service center | Django, HTML, Bootstrap | [Code](https://github.com/Shivam-123-yadav/KlickIT-Bose-Service-Center) |
-| **TrackAttend** | Attendance tracker with holiday management and Google Sheets sync | Python, Django, Google Sheets API | [Code](https://github.com/Shivam-123-yadav/TrackAttend-Smart-Attendance-Tracker) |
-| **TaskMaster** | Project and task management with user accounts and a REST API | Django REST Framework, JavaScript | [Code](https://github.com/Shivam-123-yadav/TaskMaster) |
+| **KLICKIT Job Sheet Dashboard** | Branch-aware job tracking with role-based access, repair statuses, ETA management and analytics | Django, DRF, React, Vite, MySQL | [Code](https://github.com/Shivam-123-yadav/KLICKIT_Dashboard) |
+| **KlickIT CRM** | Internal multi-branch service workflow with job sheets, quotations, billing, audit history and notifications | Django, DRF, MySQL, Celery, Redis | [Code](https://github.com/Shivam-123-yadav/klickit-crm) |
+| **KlickIT Booking Platform** | Onsite and offsite service bookings, Cashfree payments, PDF confirmations and notifications | Django, MySQL, Cashfree, Twilio | [Code](https://github.com/Shivam-123-yadav/KlickIT-Solutions-Corporate-Platform) &middot; [Live](https://klickit.co.in) |
+| **User Control System** | Full-stack user management with JWT authentication, protected routes and role-based access | Django, DRF, React, SimpleJWT | [Backend](https://github.com/Shivam-123-yadav/fullstack-user-control-backend) &middot; [Frontend](https://github.com/Shivam-123-yadav/fullstack-user-control-frontend) |
+| **TrackAttend** | Employee attendance with camera check-in, attendance rules and Google Sheets sync | Django, PostgreSQL, Google Sheets API | [Code](https://github.com/Shivam-123-yadav/TrackAttend-Smart-Attendance-Tracker) |
+| **Market Intelligence Pipeline** | Python pipeline for collecting and processing market discussions, TF-IDF analysis, sentiment signals and reports | Python, Pandas, scikit-learn, Parquet | [Code](https://github.com/Shivam-123-yadav/market-intelligence) |
 
 ## Experience
 
-**Python Full Stack Developer, KlickIT Solutions & Services**
-Built and maintain the company's production apps (service dashboard, CRM, corporate booking site). I own API design, JWT/RBAC auth, PostgreSQL tuning, Celery background jobs and Linux deployments with Nginx and Gunicorn.
+**Python Full Stack Developer, KlickIT Solutions & Services**  
+Build and maintain business applications for service operations, including a job dashboard, CRM and booking platform. Work spans API design, authentication and access control, database-backed workflows, background jobs and deployment.
 
-**Full Stack Developer Intern, Digital Blinc**
-Built React interfaces against REST APIs: CRUD workflows, authentication, search and filtering, and secure file uploads.
+**Full Stack Developer Intern, Digital Blinc**  
+Built React interfaces integrated with REST APIs, including CRUD workflows, authentication, search and filtering, and file uploads.
 
 ## Currently Learning
 
@@ -78,4 +78,4 @@ AWS (EC2, S3) &middot; System Design &middot; Scalable backend architecture
 
 ---
 
-<p align="center">Open to Python / Full Stack Developer roles. The fastest way to reach me is <a href="mailto:sshivamyadav272@gmail.com">email</a>.</p>
+<p align="center">Open to Python / Full Stack Developer roles. Reach me at <a href="mailto:sshivamyadav272@gmail.com">sshivamyadav272@gmail.com</a>.</p>
